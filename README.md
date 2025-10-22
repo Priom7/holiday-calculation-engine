@@ -113,6 +113,218 @@ Each employee’s calculation result looks like this:
 
 ---
 
+# 🧾 Employee Holiday Summary Report (2024-12-01 → 2025-11-30)
+
+Generated: **2025-10-22T14:29:48Z**
+
+---
+
+## 👤 Employee: John Smith (`EMP001`)
+**Email:** john.smith@company.com  
+**Sub-Org:** Sub Org A  
+
+### 🗓️ Holiday Year
+**2024-12-01 → 2025-11-30**
+
+### 📊 Summary
+| Metric | Value |
+|--------|--------|
+| Total Entitlement (All Contracts) | 35.64 |
+| Bank Holidays Available | 8 |
+| Christmas Holidays Available | 3 |
+| Discretionary Holidays | 24.64 |
+| Total Booked Days | 5.5 |
+| Current Balance | 30.14 |
+
+---
+
+### 🔹 Contract Breakdown
+
+#### 1️⃣ Contract: `CONT001`
+| Field | Details |
+|--------|----------|
+| Type | Full Time |
+| Sub-Org ID | ORG_A |
+| Period | 2024-12-01 → 2025-03-31 |
+| Line Manager | Manager A |
+| Working Days | Monday–Friday |
+| Total Entitlement | 11.86 |
+| Bank Holidays | 3 |
+| Christmas Holidays | 3 |
+| Discretionary Holidays | 5.86 |
+| Working Days in Period | 83 |
+| Booked Days | 2.5 |
+| Carry Forward | 0 |
+| Total Available | 11.86 |
+| Used | 2.5 |
+| Balance | 9.36 |
+
+**📅 Booked Holidays:**
+| ID | Date | Type | Status | Reason |
+|----|------|------|---------|--------|
+| book_001 | 2025-01-15 | full_day | approved | Personal |
+| book_002 | 2025-02-10 | full_day | approved | Family Time |
+| book_003 | 2025-02-20 | half_day_morning | approved | Medical |
+
+---
+
+#### 2️⃣ Contract: `CONT002`
+| Field | Details |
+|--------|----------|
+| Type | Part Time |
+| Sub-Org ID | ORG_B |
+| Period | 2025-04-01 → 2025-09-30 |
+| Line Manager | Manager B |
+| Working Days | Monday, Wednesday, Friday |
+| Total Entitlement | 17.64 |
+| Bank Holidays | 5 |
+| Discretionary | 12.64 |
+| Carry Forward | 9.36 |
+| Total Available | 27 |
+| Used | 1 |
+| Balance | 26 |
+
+**📅 Booked Holidays:**
+| ID | Date | Type | Status | Reason |
+|----|------|------|---------|--------|
+| book_004 | 2025-05-15 | full_day | approved | Vacation |
+
+---
+
+#### 3️⃣ Contract: `CONT003`
+| Field | Details |
+|--------|----------|
+| Type | Full Time |
+| Sub-Org ID | ORG_C |
+| Period | 2025-10-01 → 2025-11-30 |
+| Line Manager | Manager C |
+| Working Days | Monday–Friday |
+| Total Entitlement | 6.14 |
+| Carry Forward | 26 |
+| Total Available | 32.14 |
+| Used | 2 |
+| Balance | 30.14 |
+
+**📅 Booked Holidays:**
+| ID | Date | Type | Status | Reason |
+|----|------|------|---------|--------|
+| book_005 | 2025-10-20 | full_day | approved | Holiday |
+| book_006 | 2025-11-10 | full_day | approved | Personal |
+
+---
+
+### 🏦 Bank Holidays
+| Date | Name |
+|------|------|
+| 2025-01-01 | New Year’s Day |
+| 2025-04-18 | Good Friday |
+| 2025-04-21 | Easter Monday |
+| 2025-05-05 | Early May Bank Holiday |
+| 2025-05-26 | Spring Bank Holiday |
+| 2025-08-25 | Summer Bank Holiday |
+| 2024-12-25 | Bank Holiday |
+| 2024-12-26 | Bank Holiday |
+
+### 🎄 Christmas Holidays
+| Date | Name |
+|------|------|
+| 2024-12-25 | Christmas Day |
+| 2024-12-26 | Boxing Day |
+| 2025-01-01 | New Year’s Day |
+
+---
+
+## 👤 Employee: Sarah Johnson (`EMP002`)
+**Email:** sarah.johnson@company.com  
+**Sub-Org:** Sub Org B  
+
+### 📊 Summary
+| Metric | Value |
+|--------|--------|
+| Total Entitlement | 36 |
+| Bank Holidays | 8 |
+| Christmas Holidays | 3 |
+| Discretionary | 25 |
+| Booked Days | 1.5 |
+| Balance | 34.5 |
+
+---
+
+#### 1️⃣ Contract: `CONT004`
+| Field | Details |
+|--------|----------|
+| Type | Full Time |
+| Period | 2024-12-01 → 2025-11-30 |
+| Working Days | Monday–Friday |
+| Total Entitlement | 36 |
+| Bank Holidays | 8 |
+| Christmas Holidays | 3 |
+| Discretionary | 25 |
+| Used | 1.5 |
+| Balance | 34.5 |
+
+**📅 Booked Holidays:**
+| ID | Date | Type | Status | Reason |
+|----|------|------|---------|--------|
+| book_007 | 2025-01-20 | full_day | approved | Holiday |
+| book_008 | 2025-03-15 | half_day_evening | approved | Appointment |
+
+---
+
+### 🏦 Bank Holidays
+(Same as above)
+
+### 🎄 Christmas Holidays
+(Same as above)
+
+---
+
+## 👤 Employee: Michael Brown (`EMP003`)
+**Email:** michael.brown@company.com  
+**Sub-Org:** Sub Org A  
+
+### 📊 Summary
+| Metric | Value |
+|--------|--------|
+| Total Entitlement | 36 |
+| Bank Holidays | 8 |
+| Christmas Holidays | 3 |
+| Discretionary | 30 |
+| Booked Days | 2 |
+| Balance | 34 |
+
+---
+
+#### 1️⃣ Contract: `CONT005`
+| Field | Details |
+|--------|----------|
+| Type | Part Time (3 days) |
+| Period | 2024-12-01 → 2025-11-30 |
+| Working Days | Tuesday, Wednesday, Thursday |
+| Total Entitlement | 36 |
+| Bank Holidays | 3 |
+| Christmas Holidays | 3 |
+| Discretionary | 30 |
+| Used | 2 |
+| Balance | 34 |
+
+**📅 Booked Holidays:**
+| ID | Date | Type | Status | Reason |
+|----|------|------|---------|--------|
+| book_009 | 2025-02-05 | full_day | approved | Holiday |
+| book_010 | 2025-07-15 | full_day | approved | Vacation |
+
+---
+
+### 🏦 Bank Holidays
+(Same as above)
+
+### 🎄 Christmas Holidays
+(Same as above)
+
+---
+
+
 ## 🧠 Core Components
 
 ### 🔹 `HolidayCalculationEngine` Class
